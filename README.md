@@ -1,72 +1,36 @@
-<!--
-    Hey there, I'm Shubham Sharma!
-    Happy to see you here exploring my README code
-    Feel free to inspire!
-    
-    But may I please ask you to follow me in return? Just a click!
-    You may also want to connect with me on LinkedIn @ss-shubham-sharma :))
--->
+<img src="./art/grid.svg" width="100%" alt="Shubham Sharma, AI and full-stack developer. A robot stands on the left of an isometric maze, with an orange flag on the right.">
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=header" alt="header"/> 
+**Can you get the robot to the flag?** Move one tile at a time, edge to edge. The purple blocks are walls.
 
-<a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=D9BED1&width=435&lines=Hello%2C+it's+Shubham+Sharma;Software+Developer" alt="Software Developer"/>
-</a>
+<details>
+<summary>Reveal the shortest route and how I found it</summary>
 
-<!--
-    Your own Terminal GIF can be created here -> https://www.terminalgif.com
--->
+<img src="./art/route.svg" width="100%" alt="One 16-move solution. From the robot, go down-right once, down-left once, down-right twice, up-right twice, down-right twice, up-right four times, down-right three times, then up-right once.">
 
-<div>
-    <img src="./gifs/about.gif" alt="About Me Terminal GIF"/>
-</div>
+The tempting route goes straight for the flag. The trick is to take a step away from it early and slip around the end of the first wall.
 
-<!--
-     My mission, because I'm a superhero!
--->
+I used **breadth-first search** to check the answer. It visits tiles in order of distance from the robot. The flag first appears at 16 moves, so no shorter route exists.
 
-### My mission
-I’m driven by the passion for solving problems! With a diverse background, I’ve always challenged myself to learn, deliver and grow. My mission is to bridge connections, empower collaboration, and tackle real-world challenges that make a meaningful difference.
+This puzzle is based on my [Robot Navigation Visualizer](https://github.com/shubhams-git/AI-Project-Algorithm-Visualizer). You can run six search algorithms on the same map in Python and Pygame, or [compare the implementations](https://github.com/shubhams-git/AI-Project-Algorithm-Visualizer/blob/master/Agent.py).
 
-<!--
-     This is the list of my skills and tools I am studying!
--->
+</details>
 
-### Main skills
-[![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,java,js,nodejs,react,express,typescript,jest,cpp,cs,html,css,bootstrap,php,androidstudio,nextjs,tailwindcss,materialui,fastapi,aws,docker,postman,postgres,figma,vscode)](https://skillicons.dev)
+## What I build
 
-### Studying
-[![Learning](https://skillicons.dev/icons?i=aws,nextjs,kubernetes,prisma,docker)](https://skillicons.dev)
+I work across Python, FastAPI and React. A question behind much of my work is how to get from a folder full of financial documents to a chart that tells you where a business is headed.
 
+### [Universal Data Extractor](https://github.com/shubhams-git/universal-extractor)
 
-<!--
-     Fast links to my socials!
--->
+A scanned invoice and an Excel workbook can hold the same information. My Python tool detects the file type, converts Office documents to PDF when needed, and uses Gemini to extract JSON. [See how it handles each format](https://github.com/shubhams-git/universal-extractor/blob/master/main.py).
 
-### Connect with me!
-<div>
-    <a href="https://www.linkedin.com/in/ss-shubham-sharma/">
-        <img src="https://github.com/user-attachments/assets/880aaea6-79b9-4058-b9b4-342391ca04ea" alt="LinkedIn" width="35" height="35"/>
-    </a>
-    <a href="https://www.credly.com/users/shubham-sharma.ccac7455">
-        <img src="https://github.com/user-attachments/assets/6cc0dbde-bca6-43e8-a460-aa67fb449c80" alt="Credly" width="35" height="35"/>
-    </a>
-</div>
+### [Financial Projections API](https://github.com/shubhams-git/ocr-engine)
 
-<!--
-     Oh, hello there, recruiters!
--->
+I built a FastAPI service that reads financial PDFs and CSVs and produces forecasts for revenue, expenses, gross profit and net profit. [Explore the backend](https://github.com/shubhams-git/ocr-engine/tree/master/backend).
 
-### Employer?
-> [!IMPORTANT]  
-> <a href="https://drive.google.com/drive/folders/1cz-E6mnCq7FTffLQj8-UD45n-nlS8Gs7?usp=drive_link" download>Download my resume</a>
+### [Projections Visualizer](https://github.com/shubhams-git/projections-visualizer)
 
-<i>Random dev joke for you!</i><br>
-<img align="center" src="https://readme-jokes.vercel.app/api?bgColor=%23073b4c&textColor=%2306d6a0&aColor=%2306d6a0&borderColor=%2306d6a0" alt="README Jokes">
+How far is a business from its target? I built a React dashboard that plots actuals, forecasts and goals together. You can isolate a metric, toggle each series and hover over a month to compare the numbers. [Explore the charts in React and Recharts](https://github.com/shubhams-git/projections-visualizer/blob/master/src/App.jsx).
 
+---
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=footer" alt="footer"/>
-
-<!--
-     Thanks for being my guest <3
--->
+[Connect on LinkedIn](https://www.linkedin.com/in/ss-shubham-sharma/) &nbsp; · &nbsp; [View my credentials](https://www.credly.com/users/shubham-sharma.ccac7455) &nbsp; · &nbsp; [Browse all repositories](https://github.com/shubhams-git?tab=repositories)
