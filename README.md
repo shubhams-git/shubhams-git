@@ -1,36 +1,43 @@
-<img src="./art/grid.svg" width="100%" alt="Shubham Sharma, AI and full-stack developer. A robot stands on the left of an isometric maze, with an orange flag on the right.">
+<picture>
+  <source media="(max-width: 760px)" srcset="./showcase/shubham-small.svg">
+  <img width="100%" src="./showcase/shubham.svg" alt="Shubham Sharma · AI and full-stack developer">
+</picture>
 
-**Can you get the robot to the flag?** Move one tile at a time, edge to edge. The purple blocks are walls.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ss-shubham-sharma/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.credly.com/users/shubham-sharma.ccac7455">Credentials</a> &nbsp; · &nbsp;
+  <a href="https://github.com/shubhams-git?tab=repositories">All repositories</a>
+</p>
 
-<details>
-<summary>Reveal the shortest route and how I found it</summary>
+## Selected projects
 
-<img src="./art/route.svg" width="100%" alt="One 16-move solution. From the robot, go down-right once, down-left once, down-right twice, up-right twice, down-right twice, up-right four times, down-right three times, then up-right once.">
+<a href="https://github.com/shubhams-git/My_Fitness_Analyser/tree/master/my-fitness-analyser"><picture>
+  <source media="(max-width: 760px)" srcset="./showcase/fitness-small.svg">
+  <img width="100%" src="./showcase/fitness.svg" alt="My Fitness Analyser · Garmin route replay and heart rate analysis in JavaScript, Node.js and MapLibre.">
+</picture></a>
 
-The tempting route goes straight for the flag. The trick is to take a step away from it early and slip around the end of the first wall.
+<a href="https://github.com/shubhams-git/xero-integration/tree/exp"><picture>
+  <source media="(max-width: 760px)" srcset="./showcase/xero-small.svg">
+  <img width="100%" src="./showcase/xero.svg" alt="Xero MCP Chatbot · Gemini requests a profit and loss report through MCP. Python, FastAPI and PostgreSQL.">
+</picture></a>
 
-I used **breadth-first search** to check the answer. It visits tiles in order of distance from the robot. The flag first appears at 16 moves, so no shorter route exists.
+<a href="https://github.com/shubhams-git/MERN_AI_Chatbot"><picture>
+  <source media="(max-width: 760px)" srcset="./showcase/rizzbot-small.svg">
+  <img width="100%" src="./showcase/rizzbot.svg" alt="RizzBot · Six AI models in one conversation. TypeScript, React and MongoDB.">
+</picture></a>
 
-This puzzle is based on my [Robot Navigation Visualizer](https://github.com/shubhams-git/AI-Project-Algorithm-Visualizer). You can run six search algorithms on the same map in Python and Pygame, or [compare the implementations](https://github.com/shubhams-git/AI-Project-Algorithm-Visualizer/blob/master/Agent.py).
+<a href="https://github.com/shubhams-git/weather_app"><picture>
+  <source media="(max-width: 760px)" srcset="./showcase/weather-small.svg">
+  <img width="100%" src="./showcase/weather.svg" alt="Weather App · Hourly forecasts and model predictions with D3.js, React and FastAPI.">
+</picture></a>
 
-</details>
+*Animated previews use sample data.* &nbsp; [Open RizzBot ↗](https://mern-ai-chatbot-delta.vercel.app/)
 
-## What I build
+## Skills
 
-I work across Python, FastAPI and React. A question behind much of my work is how to get from a folder full of financial documents to a chart that tells you where a business is headed.
+<picture>
+  <source media="(max-width: 760px)" srcset="./showcase/skills-small.svg">
+  <img width="100%" src="./showcase/skills.svg" alt="TypeScript, JavaScript, Python, React, Next.js, D3.js, Node.js, FastAPI, PostgreSQL, MongoDB, Docker and AWS">
+</picture>
 
-### [Universal Data Extractor](https://github.com/shubhams-git/universal-extractor)
-
-A scanned invoice and an Excel workbook can hold the same information. My Python tool detects the file type, converts Office documents to PDF when needed, and uses Gemini to extract JSON. [See how it handles each format](https://github.com/shubhams-git/universal-extractor/blob/master/main.py).
-
-### [Financial Projections API](https://github.com/shubhams-git/ocr-engine)
-
-I built a FastAPI service that reads financial PDFs and CSVs and produces forecasts for revenue, expenses, gross profit and net profit. [Explore the backend](https://github.com/shubhams-git/ocr-engine/tree/master/backend).
-
-### [Projections Visualizer](https://github.com/shubhams-git/projections-visualizer)
-
-How far is a business from its target? I built a React dashboard that plots actuals, forecasts and goals together. You can isolate a metric, toggle each series and hover over a month to compare the numbers. [Explore the charts in React and Recharts](https://github.com/shubhams-git/projections-visualizer/blob/master/src/App.jsx).
-
----
-
-[Connect on LinkedIn](https://www.linkedin.com/in/ss-shubham-sharma/) &nbsp; · &nbsp; [View my credentials](https://www.credly.com/users/shubham-sharma.ccac7455) &nbsp; · &nbsp; [Browse all repositories](https://github.com/shubhams-git?tab=repositories)
+<!-- Skill marks from Simple Icons (https://simpleicons.org/). Display lettering in Barlow Condensed. -->
